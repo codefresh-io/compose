@@ -1,5 +1,5 @@
 # DHI source: https://hub.docker.com/repository/docker/octopusdeploy/dhi-docker
-FROM octopusdeploy/dhi-docker:29.10.1-cli@sha256:7f4f97c98319e0be3748d60c0d1e5f8686a8714edf26ed97afac843b59b6b321 AS docker
+FROM octopusdeploy/dhi-docker:29.10.1-cli@sha256:4f5d9130f1ce0f15de9b0037222e4eb7f5c3bfb036a322a2afb7b5655937c168 AS docker
 
 
 # DHI source: https://hub.docker.com/repository/docker/octopusdeploy/dhi-debian-base
